@@ -1,0 +1,33 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --teal: #1D9E75;
+  --teal-light: #5DCAA5;
+  --teal-dim: #0F6E56;
+  --bg: #0d0f0e;
+  --bg2: #141716;
+  --bg3: #1a1e1c;
+  --text: #e8ede9;
+  --muted: #7a8c82;
+  --border: rgba(29, 158, 117, 0.18);
+  --mono: 'Space Mono', monospace;
+  --sans: 'DM Sans', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
